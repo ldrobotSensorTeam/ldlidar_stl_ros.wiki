@@ -1,0 +1,68 @@
+# 乐动机器人树莓派定制镜像用户手册
+
+> ***version:*** v1.0          ***date:*** 2022-03-24       ***author:*** LdrobotSensorTeam
+
+# 1. 镜像简介
+
+## 1.1. 镜像组成:
+- raspberrypi raspbian OS:     2020-08-20-raspios-buster-armhf版本
+- ROS环境：ROS melodic 版本
+- LDROBOT LiDAR LD06/LD19 ROS Package 
+
+## 1.2. 硬件支持：
+- raspberrypi 3B+ SBC 、raspberrypi 4B SBC
+- SD卡，大小>= 16GB
+
+# 2. 镜像使用
+
+## 2.1. 下载镜像文件
+
+（链接）
+
+镜像文件名为:
+
+## 2.1. 镜像文件写入SD卡
+- 通过Win32DiskImager工具写入，写入成功后插入树莓派卡槽，并通电运行镜像系统
+
+## 2.2. 系统登录相关信息
+
+- ***username:***      `pi`
+- ***hostname:***      `raspberrypi`
+- ***passward:***       `pi`
+
+## 2.3.  运行激光雷达节点
+
+- **step1:**  确保激光雷达设备已连接raspberrypi SBC,并通过快捷键`Ctrl+Alt+T`打开一个终端
+- **step2:**  通过'ls -l /dev'检索雷达设备对应的端口设备文件，并给予可执行权限，然后修改lanuch文件参数。以你的设备对应的端口文件是"/dev/ttyUSB0"为例。
+```bash
+  $ sudo chmod 777 /dev/ttyUSB0
+```
+- - **step2.1:** 若产品为LDROBOT LiDAR LD06 ，则修改`ld06.launch`文件中的`port_name`参数值为`/dev/ttyUSB0`
+  ```bash
+  $ nano ~/ldlidar_ros_ws/src/ldlidar_stl_ros/launch/ld06.launch
+   ```
+![example](https://user-images.githubusercontent.com/66579525/159856384-371edb59-662f-42fd-b834-d287dedb448e.png)
+
+- - **step2.2:** 若产品为LDROBOT LiDAR LD19 ，则修改`ld19.launch`文件中的`port_name`参数值`/dev/ttyUSB0`
+  ```bash
+  $ nano ~/ldlidar_ros_ws/src/ldlidar_stl_ros/launch/ld19.launch
+  ```
+![example1](https://user-images.githubusercontent.com/66579525/159856396-4bc02bcf-2d7c-4958-b1d0-afbaedacf829.png)
+
+- **step3:**  使用roslaunch启动雷达节点
+
+- - **step3.1:**  若产品为LDROBOT LiDAR  LD06,则在终端中运行如下命令：
+  ```bash
+    $ roslaunch ldlidar_stl_ros ld06.launch
+  ```
+- - **step3.2:** 若产品为LDROBOT LiDAR LD19,则在终端中运行如下命令：
+  ```bash
+    $ roslaunch ldlidar_stl_ros ld19.launch
+  ```
+
+- **step4:**  Rviz工具查看激光雷达云图
+
+参考文档《LDRobot_LD06 Raspberry Pi Raspbian User manual_v2.8.pdf》，注意：LD19在rviz中laserScan里面的Topic name需要修改为"/LiDAR/LD019"
+
+
+
