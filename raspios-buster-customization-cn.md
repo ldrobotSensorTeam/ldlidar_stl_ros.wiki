@@ -5,13 +5,13 @@
 # 1. 镜像简介
 
 ## 1.1. 镜像组成:
-- raspberrypi raspbian OS:     2020-08-20-raspios-buster-armhf版本
-- ROS环境：ROS melodic 版本
+- raspberrypi raspbian OS 版本:     2020-08-20-raspios-buster-armhf
+- ROS环境版本：ROS melodic
 - LDROBOT LiDAR LD06/LD19 ROS Package 
 
 ## 1.2. 硬件支持：
 - raspberrypi 3B+ SBC 、raspberrypi 4B SBC
-- SD卡，大小>= 16GB
+- SD卡，容量大于或等于 16GB
 
 # 2. 镜像使用
 
@@ -49,7 +49,7 @@
   ```
 ![example1](https://user-images.githubusercontent.com/66579525/159856396-4bc02bcf-2d7c-4958-b1d0-afbaedacf829.png)
 
-- **step3:**  使用roslaunch启动雷达节点
+- **step3:**  使用roslaunch启动激光雷达节点
 
 - - **step3.1:**  若产品为LDROBOT LiDAR  LD06,则在终端中运行如下命令：
   ```bash
@@ -62,7 +62,7 @@
 
 - **step4:**  Rviz工具查看激光雷达云图
 
-参考文档《LDRobot_LD06 Raspberry Pi Raspbian User manual_v2.8.pdf》，注意：LD19在rviz中laserScan里面的Topic name需要修改为"/LiDAR/LD019"
+参考文档[《LDRobot_LD06 Raspberry Pi Raspbian User manual_v2.8.pdf》](https://github.com/ldrobotSensorTeam/ldlidar_stl_ros/releases/download/v2.2.5/LDRobot_LD06.Raspberry.Pi.Raspbian.User.manual_v2.8.pdf)，注意：LD19在rviz中laserScan里面的Topic name需要修改为"/LiDAR/LD019"
 
 
 
