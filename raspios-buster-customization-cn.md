@@ -19,7 +19,7 @@
 
 （链接）
 
-镜像文件名为:
+镜像文件名为:2022-03-24-raspios-buster-armhf-ldrobot-customization.img.xz
 
 ## 2.1. 镜像文件写入SD卡
 - 通过Win32DiskImager工具写入，写入成功后插入树莓派卡槽，并通电运行镜像系统
