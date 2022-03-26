@@ -19,7 +19,7 @@
 
 （下载链接）
 
-镜像文件名为:
+The image file name is 2022-03-24-raspios-buster-armhf-ldrobot-customization.img.xz
 
 ## 2.1. Write the image file to SD card and run the system
 - Write through the Win32DiskImager tool, insert it into the Raspberry Pi card slot after successful writing, and power on the system
