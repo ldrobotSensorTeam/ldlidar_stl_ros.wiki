@@ -17,9 +17,9 @@
 
 ## 2.1. 下载镜像文件
 
-（链接）
+- 链接：https://pan.baidu.com/s/1fvTfXBbWC9E5XNNUY5aJhw   提取码：ky8a
 
-镜像文件名为:2022-03-24-raspios-buster-armhf-ldrobot-customization.img.xz
+镜像文件名为:  2022-03-24-raspios-buster-armhf-ldrobot-customization.img.xz
 
 ## 2.1. 镜像文件写入SD卡
 - 通过Win32DiskImager工具写入，写入成功后插入树莓派卡槽，并通电运行镜像系统
