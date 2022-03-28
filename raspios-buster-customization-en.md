@@ -17,7 +17,7 @@
 
 ## 2.1. Download image file
 
-（下载链接）
+- download link：https://pan.baidu.com/s/1fvTfXBbWC9E5XNNUY5aJhw    extraction code：`ky8a`
 
 The image file name is 2022-03-24-raspios-buster-armhf-ldrobot-customization.img.xz
 
