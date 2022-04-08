@@ -62,7 +62,7 @@
 
 - **step4:**  Rviz工具查看激光雷达云图
 
-参考文档[《LDRobot_LD06 Raspberry Pi Raspbian User manual_v2.8.pdf》](https://github.com/ldrobotSensorTeam/ldlidar_stl_ros/releases/download/v2.2.5/LDRobot_LD06.Raspberry.Pi.Raspbian.User.manual_v2.8.pdf)，注意：LD19在rviz中laserScan里面的Topic name需要修改为"/LiDAR/LD019"
+参考文档[《LDRobot_LD06 Raspberry Pi Raspbian User manual_v2.9.pdf》](https://github.com/ldrobotSensorTeam/ldlidar_stl_ros/releases/download/v2.2.6/LDRobot_LD06.Raspberry.Pi.Raspbian.User.manual_v2.9.pdf)，注意：LD19在rviz中laserScan里面的Topic name需改为"/LiDAR/LD019"
 
 
 
