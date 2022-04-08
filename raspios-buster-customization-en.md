@@ -62,7 +62,7 @@ The image file name is 2022-03-24-raspios-buster-armhf-ldrobot-customization.img
 
 - **step4:**  Rviz tool to view lidar cloud images
 
-Refer to the document [《LDRobot_LD06 Raspberry Pi Raspbian User manual_v2.9.pdf》](https://github.com/ldrobotSensorTeam/ldlidar_stl_ros/releases/download/v2.2.6/LDRobot_LD06.Raspberry.Pi.Raspbian.User.manual_v2.9.pdf), note: The Topic name of LD19 in laserScan in rviz needs to be changed to "/LiDAR/LD019"
+Refer to the document [《LDRobot_LD06 Raspberry Pi Raspbian User manual_v2.9.pdf》](https://github.com/ldrobotSensorTeam/ldlidar_stl_ros/releases/download/v2.2.6/LDRobot_LD06.Raspberry.Pi.Raspbian.User.manual_v2.9.pdf), note: The Topic name of LD19 in laserScan in rviz needs to be changed to "/LiDAR/LD19"
 
 
 
