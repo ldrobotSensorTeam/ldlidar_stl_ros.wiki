@@ -17,9 +17,9 @@
 
 ## 2.1. Download image file
 
-- download link：https://pan.baidu.com/s/1fvTfXBbWC9E5XNNUY5aJhw    extraction code：`ky8a`
-
-The image file name is 2022-03-24-raspios-buster-armhf-ldrobot-customization.img.xz
+- download link 1：https://pan.baidu.com/s/1fvTfXBbWC9E5XNNUY5aJhw    extraction code：`ky8a`
+- download link 2: https://drive.google.com/file/d/1ylMTFGRZ9cRcy3Njvf10cxDo4Wy3tfCB/view?usp=sharing
+- The image file name is 2022-03-24-raspios-buster-armhf-ldrobot-customization.img.xz
 
 ## 2.1. Write the image file to SD card and run the system
 - Write through the Win32DiskImager tool, insert it into the Raspberry Pi card slot after successful writing, and power on the system
