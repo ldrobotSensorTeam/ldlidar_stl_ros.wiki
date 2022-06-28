@@ -1,6 +1,6 @@
 # 乐动机器人树莓派定制镜像用户手册
 
-> ***version:*** v1.0          ***date:*** 2022-03-24       ***author:*** LdrobotSensorTeam
+> ***version:*** v1.1         ***date:*** 2022-06-28       ***author:*** LdrobotSensorTeam
 
 # 1. 镜像简介
 
@@ -35,11 +35,21 @@
 - **step1:**  确保激光雷达设备已连接raspberrypi SBC,并通过快捷键`Ctrl+Alt+T`打开一个终端
 - **step2:**  通过'ls -l /dev'检索雷达设备对应的端口设备文件，并给予可执行权限，然后修改lanuch文件参数。以你的设备对应的端口文件是"/dev/ttyUSB0"为例。
 ```bash
-  $ sudo chmod 777 /dev/ttyUSB0
+  sudo chmod 777 /dev/ttyUSB0
+```
+- **注意:** 首次使用镜像，建议更新一下镜像中自带的激光雷达ROS驱动包
+```bash
+cd ~ && cd ~/ldlidar_ros_ws/src/
+```
+```bash
+rm -rf ldlidar_stl_ros/
+```
+```bash
+git clone  https://github.com/ldrobotSensorTeam/ldlidar_stl_ros.git
 ```
 - - **step2.1:** 若产品为LDROBOT LiDAR LD06 ，则修改`ld06.launch`文件中的`port_name`参数值为`/dev/ttyUSB0`
   ```bash
-  $ nano ~/ldlidar_ros_ws/src/ldlidar_stl_ros/launch/ld06.launch
+  nano ~/ldlidar_ros_ws/src/ldlidar_stl_ros/launch/ld06.launch
    ```
 ![example](https://user-images.githubusercontent.com/66579525/159856384-371edb59-662f-42fd-b834-d287dedb448e.png)
 
@@ -52,17 +62,22 @@
 - **step3:**  使用roslaunch启动激光雷达节点
 
 - - **step3.1:**  若产品为LDROBOT LiDAR  LD06,则在终端中运行如下命令：
+- - - 启动雷达节点
   ```bash
-    $ roslaunch ldlidar_stl_ros ld06.launch
+  roslaunch ldlidar_stl_ros ld06.launch
+  ```
+- - - 启动雷达节点并在Rviz上显示激光雷达云图
+  ```bash
+  roslaunch ldlidar_stl_ros viewer_ld06_kinetic_melodic.launch
   ```
 - - **step3.2:** 若产品为LDROBOT LiDAR LD19,则在终端中运行如下命令：
+- - - 启动雷达节点
   ```bash
-    $ roslaunch ldlidar_stl_ros ld19.launch
+  roslaunch ldlidar_stl_ros ld19.launch
   ```
-
-- **step4:**  Rviz工具查看激光雷达云图
-
-参考文档[《LDRobot_LD06 Raspberry Pi Raspbian User manual_v2.9.pdf》](https://github.com/ldrobotSensorTeam/ldlidar_stl_ros/releases/download/v2.2.6/LDRobot_LD06.Raspberry.Pi.Raspbian.User.manual_v2.9.pdf)，注意：LD19在rviz中laserScan里面的Topic name需改为"/LiDAR/LD19"
-
+- - - 启动雷达节点并在Rviz上显示激光雷达云图
+  ```bash
+  roslaunch ldlidar_stl_ros viewer_ld19_kinetic_melodic.launch
+  ```
 
 
