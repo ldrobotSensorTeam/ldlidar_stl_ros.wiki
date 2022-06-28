@@ -1,6 +1,6 @@
 # LDROBOT Raspberry Pi Custom Mirror User Manual
 
-> ***version:*** v1.0          ***date:*** 2022-03-24       ***author:*** LdrobotSensorTeam
+> ***version:*** v1.1          ***date:*** 2022-06-28       ***author:*** LdrobotSensorTeam
 
 # 1. Introduction to mirroring
 
@@ -37,6 +37,16 @@
 ```bash
   $ sudo chmod 777 /dev/ttyUSB0
 ```
+- **Note:** It is recommended to update the LIdar ROS driver package in the mirror for the first time
+```bash
+cd ~ && cd ~/ldlidar_ros_ws/src/
+```
+```bash
+rm -rf ldlidar_stl_ros/
+```
+```bash
+git clone  https://github.com/ldrobotSensorTeam/ldlidar_stl_ros.git
+```
 - - **step2.1:** If the product is LDROBOT LiDAR LD06, modify the `port_name` parameter in the `ld06.launch` file to `/dev/ttyUSB0`
   ```bash
   $ nano ~/ldlidar_ros_ws/src/ldlidar_stl_ros/launch/ld06.launch
@@ -52,17 +62,20 @@
 - **step3:**  Start the lidar node with roslaunch
 
 - - **step3.1:**  If the product is LDROBOT LiDAR LD06, run the following command in the terminal:
-  ```bash
-    $ roslaunch ldlidar_stl_ros ld06.launch
-  ```
+- - - start ld06 lidar node
+```bash
+roslaunch ldlidar_stl_ros ld06.launch
+```
+- - - start ld06 lidar node and show lidar data on the Rviz
+```bash
+roslaunch ldlidar_stl_ros viewer_ld06_kinetic_melodic.launch
+```
 - - **step3.2:** If the product is LDROBOT LiDAR LD19, run the following command in the terminal:
-  ```bash
-    $ roslaunch ldlidar_stl_ros ld19.launch
-  ```
-
-- **step4:**  Rviz tool to view lidar cloud images
-
-Refer to the document [《LDRobot_LD06 Raspberry Pi Raspbian User manual_v2.9.pdf》](https://github.com/ldrobotSensorTeam/ldlidar_stl_ros/releases/download/v2.2.6/LDRobot_LD06.Raspberry.Pi.Raspbian.User.manual_v2.9.pdf), note: The Topic name of LD19 in laserScan in rviz needs to be changed to "/LiDAR/LD19"
-
-
-
+- - - start ld19 lidar node
+```bash
+roslaunch ldlidar_stl_ros ld19.launch
+```
+- - - start ld19 lidar node and show lidar data on the Rviz
+```bash
+roslaunch ldlidar_stl_ros viewer_ld19_kinetic_melodic.launch
+```
